@@ -69,14 +69,6 @@ Our current prototype focuses on the **UCI Heart Disease (Cleveland)** dataset a
 
 </div>
 
-## Development roadmap
-
-- [x] Heart Disease dataset preprocessing and 32-dimensional vector generation
-- [x] Plaintext cosine-similarity Top-K baseline
-- [x] Search API and clinical interface integration for plaintext search
-- [ ] CKKS / HE-C³ engine integration
-- [ ] Encrypted similarity-search validation against the plaintext baseline
-- [ ] Security and performance evaluation
 
 ## Research & references
 
